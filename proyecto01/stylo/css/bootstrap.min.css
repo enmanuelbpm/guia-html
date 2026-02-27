@@ -1,0 +1,24 @@
+body{
+    color: brown;
+    text-align: center;
+    background-color: aquamarine;
+}
+img{
+    border-radius: 0%;
+    display: block;
+    margin: auto;
+
+}
+.img{
+    margin: auto;
+    display: block;
+}
+table{
+    text-align: center;
+    border-collapse: collapse;
+    border: 1px solid black;
+    margin: auto;
+}
+th{
+    color: black;
+}
